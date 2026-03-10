@@ -31,3 +31,5 @@ pub trait EntityRepository: Send + Sync {
   //  async fn get_latest_by_entity(&self, entity_id: &str) -> anyhow::Result<Option<RegistryRecord>>;
   //  async fn get_history(&self, entity_id: &str) -> anyhow::Result<Vec<RegistryRecord>>;
 }
+
+pub mod map;
