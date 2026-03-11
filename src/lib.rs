@@ -33,4 +33,5 @@ pub trait EntityRepository: Send + Sync {
 }
 
 pub mod map;
+pub mod graphs;
 pub use map::{UnifiedMap, UnifiedSpatialHeader, Pose, GraphData};
